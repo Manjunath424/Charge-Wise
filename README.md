@@ -4,9 +4,9 @@
 
 [![Tests](https://github.com/Manjunath424/Charge-Wise/actions/workflows/tests.yml/badge.svg)](https://github.com/Manjunath424/Charge-Wise/actions/workflows/tests.yml)
 
-🌐 **Live Demo:** https://your-project.onrender.com
+🌐 **Live Demo:** https://Charge-Wise.onrender.com
 
-📚 **API Docs:** https://your-project.onrender.com/docs
+📚 **API Docs:** https://Charge-Wise.onrender.com/docs
 
 # ⚡ ChargeWise  
 ### EV Battery & Charging Intelligence Platform
